@@ -1,0 +1,15 @@
+[Unit]
+Description=Squad map rotation schedule
+After=network.target
+
+[Service]
+User=squad
+StateDirectory=map-rotation
+ExecStart=/usr/bin/node /opt/map-rotation/bot.mjs /etc/map-rotation.json
+Restart=on-failure
+RestartSec=30
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

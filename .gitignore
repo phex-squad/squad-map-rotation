@@ -1,0 +1,10 @@
+config.json
+config.*.json
+!config.example.json
+*.cfg
+*.log
+*.pid
+*.lock
+rollback/
+.env*
+*.pending

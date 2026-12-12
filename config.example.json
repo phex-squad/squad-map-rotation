@@ -1,0 +1,11 @@
+{
+  "serverCfg": "/home/squad/SquadGame/ServerConfig/Server.cfg",
+  "timeZone": "Europe/Moscow",
+  "layerListAt": "06:00",
+  "voteAt": "18:00",
+  "rcon": {
+    "host": "127.0.0.1",
+    "port": 21114,
+    "password": "CHANGE_ME"
+  }
+}
